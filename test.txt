@@ -1,2 +1,3 @@
 new project
 zero 1
+ doing in vs code 
